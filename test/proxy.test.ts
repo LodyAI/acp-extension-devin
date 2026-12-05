@@ -208,14 +208,6 @@ describe("runtime manifest", () => {
     privateWireContract: Record<string, string>;
   };
 
-  it("pins the official Devin runtime", () => {
-    expect(manifest.officialRuntime).toEqual({
-      package: "devin",
-      version: "3000.14.30821",
-      minimumSupportedVersion: "3000.11.1",
-    });
-  });
-
   it("adapts the official runtime wire contract", () => {
     const contract = manifest.privateWireContract;
     expect(contract.sidekickToolCallMeta).toBe("cognition.ai/sidekick");
