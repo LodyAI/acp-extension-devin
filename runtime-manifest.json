@@ -1,7 +1,7 @@
 {
   "officialRuntime": {
     "package": "devin",
-    "version": "3000.16.16",
+    "version": "3000.17.16",
     "minimumSupportedVersion": "3000.11.1"
   },
   "privateWireContract": {
